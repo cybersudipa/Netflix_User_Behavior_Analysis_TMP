@@ -1,0 +1,48 @@
+{
+  "project": "Netflix User Watching Behavior Analysis",
+  "team": "Cyber Hunters",
+  "dataset_note": "Simulated streaming-platform behaviour dataset supplied with the assignment; not official Netflix telemetry.",
+  "metrics": {
+    "users": 50000,
+    "features_including_id_and_target": 20,
+    "unique_user_ids": 50000,
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "churned_users": 9964,
+    "retained_users": 40036,
+    "churn_rate": 0.19928,
+    "churn_rate_95ci_low": 0.1958018125184159,
+    "churn_rate_95ci_high": 0.20280439207158588,
+    "mean_age": 40.97924,
+    "median_age": 41.0,
+    "mean_tenure_months": 29.874,
+    "median_tenure_months": 30.0,
+    "mean_watch_minutes_per_day": 154.94652,
+    "median_watch_minutes_per_day": 155.0,
+    "mean_binge_sessions_per_month": 7.00252,
+    "mean_completion_rate_pct": 64.53342,
+    "mean_rating": 3.002316,
+    "mean_recommendation_click_rate_pct": 49.563,
+    "share_last_login_30plus_days": 0.49592,
+    "share_last_login_45plus_days": 0.24938,
+    "mean_estimated_monthly_watch_minutes": 4648.3956,
+    "mean_engagement_index_0_100": 49.908797835497836
+  },
+  "model_diagnostic": {
+    "test_rows": 10000,
+    "test_churn_prevalence": 0.1993,
+    "roc_auc": 0.4916116737042244,
+    "average_precision": 0.19156514869485236,
+    "accuracy": 0.8007,
+    "balanced_accuracy": 0.5,
+    "brier_score": 0.1599657403366456,
+    "majority_class_accuracy": 0.8007,
+    "prevalence_baseline_average_precision": 0.1993
+  },
+  "notes": [
+    "The file is a one-row-per-user cross-sectional snapshot; it has no event timestamps or subscription cancellation timestamp.",
+    "Monthly fee is not linked to the subscription tier in this file (chi-square p approximately 0.922); do not treat the fee sum as observed revenue.",
+    "A 45-day last-login threshold is an analyst-defined dormancy proxy, not a dataset-provided business definition.",
+    "Near-zero associations and a holdout ROC-AUC near 0.50 indicate the supplied fields do not support actionable churn prediction."
+  ]
+}

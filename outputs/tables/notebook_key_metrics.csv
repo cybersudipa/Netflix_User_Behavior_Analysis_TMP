@@ -1,0 +1,11 @@
+metric,value
+users,50000.0
+churned_users,9964.0
+churn_rate_pct,19.928
+missing_cells,0.0
+duplicate_rows,0.0
+mean_watch_minutes_per_day,154.9465
+mean_binge_sessions_per_month,7.0025
+share_last_login_30plus_days_pct,49.592
+share_last_login_45plus_days_pct,24.938
+mean_engagement_index_0_100,49.9088

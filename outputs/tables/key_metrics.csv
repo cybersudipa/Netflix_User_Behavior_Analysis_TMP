@@ -1,0 +1,12 @@
+metric,value,interpretation
+Rows / users,50000,One record per user in the supplied file
+Churn rate,19.93%,"9,964 Yes labels out of 50,000 records"
+95% churn CI,19.58%–20.28%,Wilson interval
+Missing cells,0,No missing cells found
+Duplicate rows,0,No exact duplicate rows found
+Average daily watch time,154.95 min,Source column unit: minutes per day
+Average binge sessions,7.00,"Per month, as described by dataset"
+30+ days since login,49.59%,Analyst-defined recency marker
+45+ days since login,24.94%,Analyst-defined dormancy proxy
+Mean engagement index,49.91/100,Equal-weight min-max composite; descriptive only
+Holdout logistic ROC-AUC,0.492,No useful predictive separation
