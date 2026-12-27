@@ -1,9 +1,9 @@
-# Netflix User Watching Behavior Analysis — Team Cyber Hunters
+# Netflix User Watching Behavior Analysis
 
 **Repository name:** `Netflix_User_Behavior_Analysis_TMP`  
 **Institution:** Government College of Engineering and Ceramic Technology  
 **Mentor:** Arijit Midya  
-**Team members:** Sudipa Mondal, Shubhrodip Haldar, Sumit Das
+**Submitted By:** Sudipa Mondal — (Team Cyber Hunters)
 
 ## Project overview
 This project performs a full exploratory data analysis of the supplied Netflix-style user watching behaviour dataset. The work includes data understanding and quality checks, univariate analysis, bivariate association testing, multivariate profiling, tenure cohort analysis, statistical hypothesis testing, a simple holdout churn-model diagnostic, and practical recommendations.
@@ -34,14 +34,11 @@ Netflix_User_Behavior_Analysis_TMP/
 │   └── netflix_user_behavior_dataset.csv
 ├── notebooks/
 │   └── netflix_user_behavior_eda.ipynb
-├── presentation/
-│   └── Netflix_User_Behavior_Analysis_Cyber_Hunters.pptx
+|--Presentation: Netflix_User_Behavior_Analysis_Cyber_Hunters.pdf
 ├── outputs/
 │   ├── analysis_summary.json
 │   ├── charts/                 # exported figures used in the deck
 │   └── tables/                 # reproducible derived result tables
-├── src/
-│   └── README.md
 ├── README.md
 ├── requirements.txt
 └── .gitignore
