@@ -2,8 +2,9 @@
 
 **Repository name:** `Netflix_User_Behavior_Analysis_TMP`  
 **Institution:** Government College of Engineering and Ceramic Technology  
+**Submitted By:** Sudipa Mondal — GCECTB-L26-2007-(Team Cyber Hunters)
+**Department:** Computer Science and Engineering 
 **Mentor:** Arijit Midya  
-**Submitted By:** Sudipa Mondal — (Team Cyber Hunters)
 
 ## Project overview
 This project performs a full exploratory data analysis of the supplied Netflix-style user watching behaviour dataset. The work includes data understanding and quality checks, univariate analysis, bivariate association testing, multivariate profiling, tenure cohort analysis, statistical hypothesis testing, a simple holdout churn-model diagnostic, and practical recommendations.
